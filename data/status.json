@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-11-28T18:05:51.813Z",
+  "generatedAt": "2026-11-28T18:19:15.043Z",
   "overall": "operational",
   "lastAlertAt": null,
   "checks": [
     {
       "name": "app-prod",
       "ok": true,
-      "ms": 301,
+      "ms": 416,
       "detail": "HTTP 200"
     },
     {
       "name": "app-staging",
       "ok": true,
-      "ms": 1672,
+      "ms": 1656,
       "detail": "HTTP 200"
     },
     {
       "name": "lead-processing",
       "ok": true,
-      "ms": 1064,
-      "detail": "avg 2982ms · p95 5923ms (1h, n=87)",
-      "metric": 2982
+      "ms": 310,
+      "detail": "avg 2971ms · p95 5858ms (1h, n=90)",
+      "metric": 2971
     },
     {
       "name": "lead-ping",
       "ok": true,
-      "ms": 1064,
+      "ms": 310,
       "detail": "no traffic in 24h"
     },
     {
@@ -37,19 +37,19 @@
     {
       "name": "sw-token-mint",
       "ok": true,
-      "ms": 359,
+      "ms": 930,
       "detail": "token minted"
     },
     {
       "name": "sw-provision",
       "ok": true,
-      "ms": 711,
+      "ms": 748,
       "detail": "create+delete OK"
     },
     {
       "name": "sw-webrtc-reg",
       "ok": true,
-      "ms": 1937,
+      "ms": 9694,
       "detail": "registered"
     }
   ]
