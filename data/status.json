@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T21:33:18.949Z",
-  "overall": "operational",
-  "lastAlertAt": null,
+  "generatedAt": "2026-12-17T21:48:02.144Z",
+  "overall": "degraded",
+  "lastAlertAt": "2026-12-17T21:48:02.144Z",
   "checks": [
     {
       "name": "app-prod",
@@ -12,45 +12,45 @@
     {
       "name": "app-staging",
       "ok": true,
-      "ms": 3516,
+      "ms": 3947,
       "detail": "HTTP 200"
     },
     {
       "name": "lead-processing",
       "ok": true,
-      "ms": 1834,
-      "detail": "avg 5201ms · p95 7905ms (1h, n=109)",
-      "metric": 5201
+      "ms": 1669,
+      "detail": "avg 5070ms · p95 7832ms (1h, n=119)",
+      "metric": 5070
     },
     {
       "name": "lead-ping",
       "ok": true,
-      "ms": 1834,
+      "ms": 1669,
       "detail": "no traffic in 24h"
     },
     {
       "name": "call-ping",
       "ok": true,
-      "ms": 1,
+      "ms": 0,
       "detail": "skipped (not configured)"
     },
     {
       "name": "sw-token-mint",
       "ok": true,
-      "ms": 200,
+      "ms": 240,
       "detail": "token minted"
     },
     {
       "name": "sw-provision",
       "ok": true,
-      "ms": 661,
+      "ms": 732,
       "detail": "create+delete OK"
     },
     {
       "name": "sw-webrtc-reg",
-      "ok": true,
-      "ms": 16146,
-      "detail": "registered"
+      "ok": false,
+      "ms": 30126,
+      "detail": "Timed out after 30000 ms while waiting for the WS endpoint URL to appear in stdout!"
     }
   ]
 }
